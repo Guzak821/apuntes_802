@@ -1,4 +1,19 @@
 - La unicidad trata de que en todo el dataset, cierto registro CORRESPONDA 
 a cierta entidad, cliente, servicio, país, etc. (No hay ningún otro registro que yo me haga pensar que si es el mismo)
 
+REGLA DE ORO
+Cuando mod mis datos NUNCA trabajaré sobre el conjunto original, ya que mi conjunto original no me consta
+que sea veridico, así que siempre hago una copia aparte y ahí trabajo.
 
+-Reglas de trabajo con datos(
+    1. Convertir las letras con acento a sin acento 
+    [á -> a]
+    [é -> e]...
+
+    2. Convertir las letras a mayusculas 
+    [Razon_Social -> uper(Razon_Social)]
+    replace -> replace ('Á', 'A')  <-- Convierte de este dato, lo qe encuentres con tal letra, cambiala por A
+               replace ('.', '')  <-- Busca lo que tenga un punto y REEMPLAZALO por una cadena vacía
+    * No lo elimina, si no que reemplaza *
+    
+    )
