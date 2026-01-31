@@ -1,0 +1,4 @@
+- La unicidad trata de que en todo el dataset, cierto registro CORRESPONDA 
+a cierta entidad, cliente, servicio, país, etc. (No hay ningún otro registro que yo me haga pensar que si es el mismo)
+
+
